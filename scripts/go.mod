@@ -1,8 +1,6 @@
 module _
 
-go 1.23.2
-
-toolchain go1.23.4
+go 1.27.0
 
 require (
 	github.com/Kunde21/markdownfmt/v3 v3.1.0
@@ -10,7 +8,7 @@ require (
 	github.com/errata-ai/vale/v3 v3.9.4
 	github.com/google/go-jsonnet v0.20.0
 	github.com/grafana/dashboard-linter v0.0.0-20231114210226-c458893a5731
-	github.com/jsonnet-bundler/jsonnet-bundler v0.6.0
+	github.com/jsonnet-bundler/jsonnet-bundler v0.6.1
 	github.com/prometheus/prometheus v0.301.0
 )
 
